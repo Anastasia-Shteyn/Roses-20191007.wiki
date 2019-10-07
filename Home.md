@@ -1,7 +1,7 @@
 Gardening
 ======
 
-What to buy
+What to *buy*
 -------
 
 1. Roses

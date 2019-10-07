@@ -12,3 +12,4 @@ What to *buy*
 * other flowers
 
 Plus some edits from aida
+Thank you Aida for the edits

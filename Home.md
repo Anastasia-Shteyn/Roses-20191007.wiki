@@ -8,7 +8,7 @@ What to buy
 1. Soil
 1. Tools
 
-*roses
-*other flowers
+* roses
+* other flowers
 
 
